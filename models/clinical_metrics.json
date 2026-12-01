@@ -1,0 +1,185 @@
+{
+  "dataset_path": "C:\\Dataset\\clinical\\Mauritania_KneePain_772x40_Synthetic.csv",
+  "n_total": 772,
+  "n_features": 30,
+  "baseline_features": [
+    "Age",
+    "Gender",
+    "Height_cm",
+    "Weight_kg",
+    "BMI",
+    "Smoking",
+    "Disease_Duration_Months",
+    "Previous_Knee_Injury",
+    "Previous_Surgery",
+    "Diabetes",
+    "Hypertension",
+    "VAS",
+    "WOMAC_Pain",
+    "WOMAC_Function",
+    "ROM",
+    "Morning_Stiffness",
+    "Swelling",
+    "NSAID",
+    "Physical_Therapy",
+    "Exercise_Frequency",
+    "Walking_Time",
+    "Sleep_Duration",
+    "PHQ9",
+    "GAD7",
+    "Pain_Catastrophizing",
+    "Health_Literacy",
+    "Self_Management",
+    "Education_Level",
+    "Occupation",
+    "Sleep_Quality"
+  ],
+  "excluded_leakage_columns": [
+    "KL_Grade",
+    "Followup_VAS",
+    "Recurrence",
+    "HealthEdu_Attendance",
+    "Attendance_Rate",
+    "Completion_Rate",
+    "Exercise_Adherence",
+    "Medication_Adherence",
+    "HealthEdu_Score",
+    "Rehab_Sessions",
+    "patient_id",
+    "ID"
+  ],
+  "splits": {
+    "train": {
+      "n": 540,
+      "pos": 273
+    },
+    "val": {
+      "n": 116,
+      "pos": 59
+    },
+    "test": {
+      "n": 116,
+      "pos": 59
+    }
+  },
+  "best_model_name": "random_forest",
+  "best_model_path": "models\\clinical_best_model.joblib",
+  "validation_metrics": {
+    "logistic_regression": {
+      "accuracy": 0.9827586206896551,
+      "precision": 1.0,
+      "recall": 0.9661016949152542,
+      "f1": 0.9827586206896551,
+      "roc_auc": 0.9982158786797503,
+      "confusion_matrix": [
+        [
+          57,
+          0
+        ],
+        [
+          2,
+          57
+        ]
+      ],
+      "threshold": 0.5,
+      "n_samples": 116
+    },
+    "random_forest": {
+      "accuracy": 0.9913793103448276,
+      "precision": 1.0,
+      "recall": 0.9830508474576272,
+      "f1": 0.9914529914529915,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          57,
+          0
+        ],
+        [
+          1,
+          58
+        ]
+      ],
+      "threshold": 0.5,
+      "n_samples": 116
+    },
+    "xgboost": {
+      "accuracy": 0.9827586206896551,
+      "precision": 1.0,
+      "recall": 0.9661016949152542,
+      "f1": 0.9827586206896551,
+      "roc_auc": 0.9991079393398752,
+      "confusion_matrix": [
+        [
+          57,
+          0
+        ],
+        [
+          2,
+          57
+        ]
+      ],
+      "threshold": 0.5,
+      "n_samples": 116
+    }
+  },
+  "test_metrics": {
+    "logistic_regression": {
+      "accuracy": 0.9741379310344828,
+      "precision": 1.0,
+      "recall": 0.9491525423728814,
+      "f1": 0.9739130434782609,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          57,
+          0
+        ],
+        [
+          3,
+          56
+        ]
+      ],
+      "threshold": 0.5,
+      "n_samples": 116
+    },
+    "random_forest": {
+      "accuracy": 0.9741379310344828,
+      "precision": 1.0,
+      "recall": 0.9491525423728814,
+      "f1": 0.9739130434782609,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          57,
+          0
+        ],
+        [
+          3,
+          56
+        ]
+      ],
+      "threshold": 0.5,
+      "n_samples": 116
+    },
+    "xgboost": {
+      "accuracy": 0.9741379310344828,
+      "precision": 1.0,
+      "recall": 0.9491525423728814,
+      "f1": 0.9739130434782609,
+      "roc_auc": 1.0,
+      "confusion_matrix": [
+        [
+          57,
+          0
+        ],
+        [
+          3,
+          56
+        ]
+      ],
+      "threshold": 0.5,
+      "n_samples": 116
+    }
+  }
+}

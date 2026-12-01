@@ -1,0 +1,48 @@
+# ============================================================
+# OA-Detect: Osteoarthritis Risk Marker Screening
+# Python Dependencies
+# ============================================================
+# Requires Python 3.10 – 3.12
+# Minimum versions updated for Python 3.12 compatibility.
+
+# --- Core Data Science ---
+# numpy<1.26 has binary incompatibilities on Python 3.12
+numpy>=1.26.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# --- Machine Learning ---
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+joblib>=1.3.0
+openpyxl>=3.1.0
+
+# --- Deep Learning ---
+# TensorFlow 2.16+ is required for Python 3.12 support.
+# TensorFlow 2.16+ ships Keras 3 internally; the standalone
+# keras package below ensures the correct Keras 3 API is used.
+tensorflow>=2.16.0
+keras>=3.0.0
+
+# --- Computer Vision ---
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# --- Visualisation ---
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# --- Web Application ---
+streamlit>=1.28.0
+
+# --- Notebook Support ---
+jupyterlab>=4.0.0
+ipykernel>=6.0.0
+
+# --- Utilities ---
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# --- Testing ---
+pytest>=7.4.0

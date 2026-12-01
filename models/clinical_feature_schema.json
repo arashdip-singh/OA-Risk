@@ -1,0 +1,236 @@
+{
+  "numeric": {
+    "Age": {
+      "min": 19.86,
+      "max": 85.0,
+      "median": 53.56,
+      "mean": 53.376481481481484,
+      "is_binary": false
+    },
+    "Gender": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "mean": 0.5055555555555555,
+      "is_binary": true
+    },
+    "Height_cm": {
+      "min": 138.4,
+      "max": 184.81,
+      "median": 161.67000000000002,
+      "mean": 161.32703703703706,
+      "is_binary": false
+    },
+    "Weight_kg": {
+      "min": 42.25,
+      "max": 129.02,
+      "median": 73.24000000000001,
+      "mean": 74.41888888888889,
+      "is_binary": false
+    },
+    "BMI": {
+      "min": 18.0,
+      "max": 40.0,
+      "median": 28.509999999999998,
+      "mean": 28.498499999999996,
+      "is_binary": false
+    },
+    "Smoking": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.24814814814814815,
+      "is_binary": true
+    },
+    "Disease_Duration_Months": {
+      "min": 1.0,
+      "max": 65.23,
+      "median": 22.055,
+      "mean": 22.716777777777775,
+      "is_binary": false
+    },
+    "Previous_Knee_Injury": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.2740740740740741,
+      "is_binary": true
+    },
+    "Previous_Surgery": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.13148148148148148,
+      "is_binary": true
+    },
+    "Diabetes": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.1685185185185185,
+      "is_binary": true
+    },
+    "Hypertension": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.3074074074074074,
+      "is_binary": true
+    },
+    "VAS": {
+      "min": 3.05,
+      "max": 8.95,
+      "median": 5.6,
+      "mean": 5.556370370370369,
+      "is_binary": false
+    },
+    "WOMAC_Pain": {
+      "min": 6.23,
+      "max": 18.29,
+      "median": 12.645,
+      "mean": 12.552351851851851,
+      "is_binary": false
+    },
+    "WOMAC_Function": {
+      "min": 22.08,
+      "max": 68.0,
+      "median": 43.56,
+      "mean": 43.85444444444445,
+      "is_binary": false
+    },
+    "ROM": {
+      "min": 98.62,
+      "max": 139.88,
+      "median": 122.91,
+      "mean": 122.78829629629628,
+      "is_binary": false
+    },
+    "Morning_Stiffness": {
+      "min": 0.44,
+      "max": 46.8,
+      "median": 19.735,
+      "mean": 19.782444444444444,
+      "is_binary": false
+    },
+    "Swelling": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 0.0,
+      "mean": 0.25555555555555554,
+      "is_binary": true
+    },
+    "NSAID": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "mean": 0.7,
+      "is_binary": true
+    },
+    "Physical_Therapy": {
+      "min": 0.0,
+      "max": 1.0,
+      "median": 1.0,
+      "mean": 0.5907407407407408,
+      "is_binary": true
+    },
+    "Exercise_Frequency": {
+      "min": 0.0,
+      "max": 6.62,
+      "median": 3.32,
+      "mean": 3.2686851851851855,
+      "is_binary": false
+    },
+    "Walking_Time": {
+      "min": 5.0,
+      "max": 108.29,
+      "median": 44.835,
+      "mean": 45.56101851851852,
+      "is_binary": false
+    },
+    "Sleep_Duration": {
+      "min": 4.0,
+      "max": 9.93,
+      "median": 7.01,
+      "mean": 7.000148148148148,
+      "is_binary": false
+    },
+    "PHQ9": {
+      "min": 0.0,
+      "max": 10.7,
+      "median": 2.1,
+      "mean": 2.476351851851852,
+      "is_binary": false
+    },
+    "GAD7": {
+      "min": 0.0,
+      "max": 10.94,
+      "median": 1.82,
+      "mean": 2.248314814814815,
+      "is_binary": false
+    },
+    "Pain_Catastrophizing": {
+      "min": 13.9,
+      "max": 37.98,
+      "median": 25.125,
+      "mean": 25.29577777777778,
+      "is_binary": false
+    },
+    "Health_Literacy": {
+      "min": 21.42,
+      "max": 100.0,
+      "median": 64.85,
+      "mean": 65.85812962962963,
+      "is_binary": false
+    },
+    "Self_Management": {
+      "min": 30.58,
+      "max": 100.0,
+      "median": 65.245,
+      "mean": 65.78362962962963,
+      "is_binary": false
+    }
+  },
+  "categorical": {
+    "Education_Level": {
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mode": 2
+    },
+    "Occupation": {
+      "values": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "mode": 1
+    },
+    "Sleep_Quality": {
+      "values": [
+        1,
+        2,
+        3
+      ],
+      "mode": 3
+    }
+  },
+  "excluded_leakage_columns": [
+    "KL_Grade",
+    "Followup_VAS",
+    "Recurrence",
+    "HealthEdu_Attendance",
+    "Attendance_Rate",
+    "Completion_Rate",
+    "Exercise_Adherence",
+    "Medication_Adherence",
+    "HealthEdu_Score",
+    "Rehab_Sessions",
+    "patient_id",
+    "ID"
+  ],
+  "target_definition": "binary_oa = 1 if KL_Grade >= 2 else 0"
+}
